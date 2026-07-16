@@ -1,4 +1,4 @@
-# Pets Hired (Peddy Projects) 🐾
+# Pets Hired  🐾
 
 ** Live Demo:** [View the Deployed Site Here](https://abd-wahed.github.io/pets-hired-A6/) 
 
